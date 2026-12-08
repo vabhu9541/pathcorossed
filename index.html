@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#17120f" />
+  <title>Path Crossed — Every coincidence leaves a clue</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="grain"></div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Path Crossed home">
+      <span class="brand-mark">P<span>×</span></span>
+      <span>PATH <b>CROSSED</b></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav class="nav" id="nav">
+      <a href="#mystery">The mystery</a>
+      <a href="#investigate">Investigate</a>
+      <a href="#timeline">Timeline</a>
+      <a href="#map">The map</a>
+      <a class="nav-cta" href="#investigate">Open case file <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section-wrap" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="live-dot"></span> CASE FILE NO. 001 <i>•</i> AN UNFINISHED STORY</div>
+        <h1>Some paths<br>cross <em>before</em><br>we know it.</h1>
+        <p class="hero-lead">Two strangers. Separate lives. A thousand little moments. What if their stories had already touched long before they ever met?</p>
+        <div class="hero-actions">
+          <a class="button button-red" href="#investigate">Begin the investigation <span>↗</span></a>
+          <a class="text-link" href="#mystery">Read the case <span>↓</span></a>
+        </div>
+        <div class="hero-meta">
+          <div><span class="meta-number">02</span><span class="meta-label">LIVES TO TRACE</span></div>
+          <div><span class="meta-number">01</span><span class="meta-label">HIDDEN CONNECTION</span></div>
+          <div><span class="meta-number">?</span><span class="meta-label">STORY TO UNCOVER</span></div>
+        </div>
+      </div>
+      <div class="hero-art">
+        <div class="art-topline"><span>CONFIDENTIAL / EYES ONLY</span><span>PC—001</span></div>
+        <div class="poster-frame">
+          <img src="assets/path-crossed-poster.png" alt="Path Crossed mystery investigation board poster" />
+          <div class="frame-stamp">UNDER<br>INVESTIGATION</div>
+        </div>
+        <div class="pin-note note-one">SUBJECT A<br><b>UNKNOWN</b></div>
+        <div class="pin-note note-two">SUBJECT B<br><b>UNKNOWN</b></div>
+        <div class="red-thread thread-one"></div>
+        <div class="red-thread thread-two"></div>
+        <div class="art-caption"><span class="tiny-cross">✳</span> THE CLUES ARE CLOSER THAN THEY SEEM</div>
+      </div>
+      <div class="hero-bottom"><span>SCROLL TO FOLLOW THE THREAD</span><span class="scroll-line"></span><span>01 / 05</span></div>
+    </section>
+
+    <section class="intro-section section-wrap" id="mystery">
+      <div class="section-kicker">01 — THE MYSTERY</div>
+      <div class="intro-grid">
+        <h2>Before the hello,<br>there may have been<br><em>a hundred almosts.</em></h2>
+        <div class="intro-text">
+          <p>Maybe they stood in the same queue. Passed the same street corner. Attended the same event, years apart—or just minutes apart.</p>
+          <p>We are looking for the invisible overlap: the place, the moment, and the tiny coincidence that connects two lives.</p>
+          <div class="quote-mark">“</div>
+          <blockquote>Every coincidence leaves a clue. Every clue leads somewhere.</blockquote>
+        </div>
+      </div>
+      <div class="evidence-strip">
+        <div class="evidence-item"><span class="evidence-icon">⌖</span><div><b>LOCATION</b><small>Where were they?</small></div></div>
+        <div class="evidence-item"><span class="evidence-icon">◷</span><div><b>TIME</b><small>When did it happen?</small></div></div>
+        <div class="evidence-item"><span class="evidence-icon">↗</span><div><b>CONNECTION</b><small>What brought them close?</small></div></div>
+      </div>
+    </section>
+
+    <section class="investigation section-wrap" id="investigate">
+      <div class="section-kicker">02 — OPEN THE CASE FILE</div>
+      <div class="section-heading">
+        <div><h2>Start connecting<br><em>the dots.</em></h2></div>
+        <p>Enter what you know about each person. The case board will help you compare their timelines and spot possible overlaps.</p>
+      </div>
+      <div class="case-board">
+        <div class="board-header"><span><i class="red-dot"></i> ACTIVE INVESTIGATION</span><span>CASE STATUS: <b>IN PROGRESS</b></span><span>FILE 001—A/B</span></div>
+        <div class="subject-grid">
+          <form class="subject-card" id="subjectA">
+            <div class="subject-head"><span class="subject-id">A</span><div><span class="micro-label">PERSON ONE</span><h3>Subject A</h3></div><span class="photo-symbol">▧</span></div>
+            <label for="nameA">Name / alias</label>
+            <input id="nameA" type="text" placeholder="e.g. Alex" autocomplete="off">
+            <div class="field-row">
+              <div><label for="cityA">City / area</label><input id="cityA" type="text" placeholder="Enter a place"></div>
+              <div><label for="yearA">Year range</label><input id="yearA" type="text" placeholder="e.g. 2019–22"></div>
+            </div>
+            <label for="clueA">Known event or clue</label>
+            <textarea id="clueA" rows="3" placeholder="A school, trip, concert, workplace, favourite café..."></textarea>
+            <div class="card-foot"><span>SUBJECT PROFILE / A</span><span>01</span></div>
+          </form>
+          <div class="cross-symbol"><span>×</span><small>FIND<br>THE<br>OVERLAP</small></div>
+          <form class="subject-card subject-b" id="subjectB">
+            <div class="subject-head"><span class="subject-id">B</span><div><span class="micro-label">PERSON TWO</span><h3>Subject B</h3></div><span class="photo-symbol">▧</span></div>
+            <label for="nameB">Name / alias</label>
+            <input id="nameB" type="text" placeholder="e.g. Sam" autocomplete="off">
+            <div class="field-row">
+              <div><label for="cityB">City / area</label><input id="cityB" type="text" placeholder="Enter a place"></div>
+              <div><label for="yearB">Year range</label><input id="yearB" type="text" placeholder="e.g. 2020–23"></div>
+            </div>
+            <label for="clueB">Known event or clue</label>
+            <textarea id="clueB" rows="3" placeholder="A school, trip, concert, workplace, favourite café..."></textarea>
+            <div class="card-foot"><span>SUBJECT PROFILE / B</span><span>02</span></div>
+          </form>
+        </div>
+        <div class="board-actions">
+          <span class="privacy-note">↳ Your entries stay in this browser session.</span>
+          <button class="button button-red" id="compareBtn" type="button">Compare the clues <span>↗</span></button>
+        </div>
+        <div class="result-panel" id="resultPanel" aria-live="polite">
+          <div class="result-top"><span class="micro-label">PRELIMINARY FINDINGS</span><span class="result-status">AWAITING INPUT</span></div>
+          <h3 id="resultTitle">The connection is still out there.</h3>
+          <p id="resultText">Add details for both subjects and compare their clues. Shared places, overlapping years and similar events may point toward a connection.</p>
+          <div class="result-tags" id="resultTags"><span>LOCATION MATCH</span><span>TIME WINDOW</span><span>SHARED CLUE</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="timeline-section section-wrap" id="timeline">
+      <div class="section-kicker">03 — THE TIMELINE</div>
+      <div class="section-heading">
+        <div><h2>Two stories.<br><em>One possible moment.</em></h2></div>
+        <p>Lay the events side by side. The overlap might be hiding in plain sight.</p>
+      </div>
+      <div class="timeline-card">
+        <div class="timeline-legend"><span><i class="legend-a"></i> SUBJECT A</span><span><i class="legend-b"></i> SUBJECT B</span><span><i class="legend-overlap"></i> POSSIBLE OVERLAP</span></div>
+        <div class="timeline-track">
+          <div class="time-axis"><span>2018</span><span>2019</span><span>2020</span><span>2021</span><span>2022</span><span>2023</span></div>
+          <div class="time-row"><b>A</b><div class="time-line"><span class="event event-a e-a1">New school</span><span class="event event-a e-a2">Moved city</span><span class="event event-a e-a3">First job</span></div></div>
+          <div class="time-row"><b>B</b><div class="time-line"><span class="event event-b e-b1">Joined a club</span><span class="event event-b e-b2">Family trip</span><span class="event event-b e-b3">New campus</span></div></div>
+          <div class="overlap-marker"><span>?</span><small>THE MOMENT<br>TO DISCOVER</small></div>
+        </div>
+        <p class="timeline-hint">Illustrative timeline · Replace these sample events with your real clues.</p>
+      </div>
+    </section>
+
+    <section class="map-section section-wrap" id="map">
+      <div class="section-kicker">04 — THE MAP OF CONNECTIONS</div>
+      <div class="section-heading">
+        <div><h2>Look closer.<br><em>Places remember.</em></h2></div>
+        <p>A shared city is a starting point. A shared street, venue or date could be the clue that changes everything.</p>
+      </div>
+      <div class="map-board">
+        <div class="map-grid"></div>
+        <svg class="route-map" viewBox="0 0 900 420" preserveAspectRatio="none" aria-hidden="true">
+          <path d="M90 330 C190 280 190 170 330 205 S520 320 610 190 S760 95 825 115" />
+          <path class="route-dash" d="M90 330 C190 280 190 170 330 205 S520 320 610 190 S760 95 825 115" />
+        </svg>
+        <div class="map-pin pin-a"><span>A</span><small>SUBJECT A</small></div>
+        <div class="map-pin pin-b"><span>B</span><small>SUBJECT B</small></div>
+        <div class="map-pin pin-x"><span>?</span><small>POSSIBLE CROSSING</small></div>
+        <div class="map-label map-label-one">NORTH DISTRICT</div>
+        <div class="map-label map-label-two">OLD TOWN</div>
+        <div class="map-label map-label-three">CENTRAL AVENUE</div>
+        <div class="map-stamp">LOCATION<br>UNVERIFIED</div>
+        <div class="map-coordinates">31° 00' N &nbsp; 75° 00' E<br>MAP REF. PC-001</div>
+      </div>
+      <p class="map-disclaimer">Concept map for the investigation. Locations shown are illustrative, not real tracking data.</p>
+    </section>
+
+    <section class="final-section section-wrap">
+      <div class="final-card">
+        <div class="final-eyebrow">05 — THE DISCOVERY</div>
+        <div class="final-symbol">✳</div>
+        <h2>Maybe it wasn't<br><em>chance after all.</em></h2>
+        <p>Every story has a point where the lines meet. Keep following the clues until you find yours.</p>
+        <button class="button button-light" id="revealBtn">Reveal the connection <span>↗</span></button>
+        <div class="reveal-message" id="revealMessage">The answer isn't written yet. Add real clues, compare the timelines, and let the evidence tell the story.</div>
+        <div class="final-file">PATH CROSSED <span>END OF FILE — OR IS IT?</span></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a class="brand" href="#home"><span class="brand-mark">P<span>×</span></span><span>PATH <b>CROSSED</b></span></a>
+    <span>AN EXPERIMENT IN COINCIDENCE & CONNECTION</span>
+    <a href="#home">BACK TO TOP ↑</a>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
